@@ -1,4 +1,3 @@
-第一部份: sqlautoreview程序的安装
 1.	安装jdk 1.6
 网上有很多资料，google一下
 2.	配置环境变量
