@@ -15,6 +15,7 @@ export JAVA_HOME= /opt/install/jdk-1.6.0_26
 export PATH=$JAVA_HOME/bin:$HOME/bin:$PATH
 3.	sqlautoreview程序上传,以及解压
 将程序sqlautoreview-0.0.1-SNAPSHOT-sqlautoreview.tar.gz文件上传到linux服务器上,执行如下的解压命令:
++
 $tar -xzvf sqlautoreview-0.0.1-SNAPSHOT-sqlautoreview.tar.gz 
 sqlautoreview-0.0.1-SNAPSHOT/lib/dom4j-1.6.1.jar
 sqlautoreview-0.0.1-SNAPSHOT/lib/xml-apis-1.0.b2.jar
@@ -33,6 +34,7 @@ sqlautoreview-0.0.1-SNAPSHOT/bin/tools-run-class.sh
 sqlautoreview-0.0.1-SNAPSHOT/conf/productdb.xml
 sqlautoreview-0.0.1-SNAPSHOT/conf/sqlmapfile.xml
 sqlautoreview-0.0.1-SNAPSHOT/conf/sqlreviewdb.xml
++
 4.	创建存放日志的目录
 进入sqlautoreview解压过后的目录,创建logs目录,程序运行的所有的日志文件都放在这个地方.
 $cd sqlautoreview-0.0.1-SNAPSHOT
